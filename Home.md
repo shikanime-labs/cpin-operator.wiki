@@ -1,8 +1,8 @@
 <!-- owner: Automata | zone: technical | purpose: Index of the cpin-operator wiki -->
-# cpin-operator
+# Cpin Operator
 
 Cloud-pi-native console and socle reimplemented as KRO
-ResourceGraphDefinitions backed by Pulumi programs — no controllers, no
+ResourceGraphDefinitions backed by Pulumi programs — no controllers and no
 database.
 
 ```text
@@ -12,7 +12,7 @@ Project CR ──► KRO (RGD) ──► pulumi.com/v1 Stack ×N ──► PKO w
 ```
 
 - Upstream: <https://github.com/shikanime-labs/cpin-operator>
-- Language: YAML (KRO RGDs, kustomize) + Go (e2e)
+- Language: YAML for KRO RGDs and kustomize, plus Go for e2e
 - License: Apache-2.0
 
 ## Pages
